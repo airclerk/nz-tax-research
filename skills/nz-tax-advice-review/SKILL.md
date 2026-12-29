@@ -16,21 +16,15 @@ description: >
   (`nz-tax-research`), checking a single named authority in isolation
   (`nz-tax-authority-check`), or financial statement tie-outs.
 argument-hint: "[draft memo/letter/note, relevant date, and any facts the draft relies on]"
-last_verified: 2026-12-29
-freshness_window: 6 months
-freshness_category: tax
-verified_against:
-  - https://www.legislation.govt.nz/
-  - https://www.taxtechnical.ird.govt.nz/
-  - https://www.taxpolicy.ird.govt.nz/
-  - https://www.ird.govt.nz/
-  - https://www.courtsofnz.govt.nz/judgments
-  - https://gazette.govt.nz/
 metadata:
   airclerk-label: "NZ tax advice review"
   airclerk-summary: "Adversarial review of a New Zealand tax memo, advice letter or internal note, verifying each claim against official sources and IRD publication status and flagging contrary authority."
-  airclerk-regions: [nz]
+  airclerk-regions: "nz"
   airclerk-version: "1.0.1"
+  last_verified: "2026-12-29"
+  freshness_window: "6 months"
+  freshness_category: "tax"
+  verified_against: "https://www.legislation.govt.nz/, https://www.taxtechnical.ird.govt.nz/, https://www.taxpolicy.ird.govt.nz/, https://www.ird.govt.nz/, https://www.courtsofnz.govt.nz/judgments, https://gazette.govt.nz/"
 ---
 
 > **Jurisdiction gate — New Zealand.** This skill encodes New Zealand rules, regulators and sources only. Before anything else, confirm the client, entity or matter is a New Zealand one. If the work is Australian or any other jurisdiction, stop and say so rather than adapting this skill. If you cannot tell, ask — do not assume from context.

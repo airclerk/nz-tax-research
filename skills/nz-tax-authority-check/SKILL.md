@@ -11,21 +11,15 @@ description: >
   replaced or safe to cite. Do not use for a substantive tax question, a new
   issue, or applying law to facts from scratch — that is nz-tax-research.
 argument-hint: '[named provision, IRD publication or case, and facts/date if checking applicability]'
-last_verified: 2026-12-29
-freshness_window: 3 months
-freshness_category: tax
-verified_against:
-  - https://www.legislation.govt.nz/
-  - https://www.taxtechnical.ird.govt.nz/
-  - https://www.taxtechnical.ird.govt.nz/about/about-our-publications
-  - https://www.courtsofnz.govt.nz/judgments
-  - https://www.ird.govt.nz/
-  - https://gazette.govt.nz/
 metadata:
   airclerk-label: "NZ tax authority check"
   airclerk-summary: "Checks whether a specific New Zealand tax provision, IRD publication, ruling or tax case is current, in force for the relevant period and applicable to the facts, before an accountant cites it."
-  airclerk-regions: [nz]
+  airclerk-regions: "nz"
   airclerk-version: "1.0.1"
+  last_verified: "2026-12-29"
+  freshness_window: "3 months"
+  freshness_category: "tax"
+  verified_against: "https://www.legislation.govt.nz/, https://www.taxtechnical.ird.govt.nz/, https://www.taxtechnical.ird.govt.nz/about/about-our-publications, https://www.courtsofnz.govt.nz/judgments, https://www.ird.govt.nz/, https://gazette.govt.nz/"
 ---
 
 > **Jurisdiction gate — New Zealand.** This skill encodes New Zealand rules, regulators and sources only. Before anything else, confirm the client, entity or matter is a New Zealand one. If the work is Australian or any other jurisdiction, stop and say so rather than adapting this skill. If you cannot tell, ask — do not assume from context.

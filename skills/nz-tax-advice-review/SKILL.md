@@ -121,10 +121,13 @@ For every material **legal** claim:
 
 1. Identify what official source would settle it (legislation, an IRD
    publication, a case, a regulator position).
-2. Search, then **open and read** that source — never rely on a search
-   snippet, and never rely on the draft's own citation without checking it
-   resolves to what the draft says it does (the mandatory search/open/read
-   protocol in `research-core.md`).
+2. Search, then **open and read** that source — when the paired NZ
+   Legislation MCP (`nz-acc-legislation`) is connected, use it first for
+   current-consolidation wording of the 10 indexed NZ Acts (falling back to
+   `legislation.govt.nz` for historical versions, unindexed Acts, or
+   regulations); never rely on a search snippet, and never rely on the
+   draft's own citation without checking it resolves to what the draft says
+   it does (the mandatory search/open/read protocol in `research-core.md`).
 3. Check the relevant date and legislation version the claim depends on;
    assign a historical-law state from `output-states.md` where a
    point-in-time question is live.

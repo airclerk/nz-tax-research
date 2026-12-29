@@ -62,7 +62,9 @@ are visible.
 Assign one whenever point-in-time law is in play.
 
 - `CURRENT_VERSION_CONFIRMED` — the current version was opened and
-  confirmed as at the research date.
+  confirmed as at the research date (including via a non-stale paired NZ
+  Legislation MCP retrieval with PCO `date_as_at` disclosed, for current-
+  consolidation law on indexed Acts).
 - `HISTORICAL_VERSION_CONFIRMED` — the version in force at the relevant
   historical date was opened and confirmed (Versions tab or official
   scan).

@@ -129,16 +129,20 @@ Run the applicable checklist:
   family's usual non-binding/information-only treatment. Read the
   document's own status statement rather than assuming the family default
   still holds unmodified.
-- **Legislation:** follow the Versions-tab point-in-time protocol
-  (the historical-law states in `references/output-states.md`) —
-  open the current page, check its status and displayed version date; for a
-  historical event, open the Versions tab and select the version in force
-  at the relevant date; check commencement, savings and transitional
-  provisions where material; record `CURRENT_VERSION_CONFIRMED`,
-  `HISTORICAL_VERSION_CONFIRMED`, `HISTORICAL_VERSION_UNCONFIRMED` or
-  `COMMENCEMENT_REVIEW_REQUIRED` alongside the `status` field below. A
-  provision that has since been renumbered or amended needs the version-at-
-  date, not the version currently displayed by default.
+- **Legislation:** follow the access note in
+  `references/nz-tax-public-sources.md` and the Versions-tab point-in-time
+  protocol (the historical-law states in `references/output-states.md`) —
+  for current consolidation of the 10 indexed NZ Acts, query the paired NZ
+  Legislation MCP first (confirming PCO `date_as_at` and checking for any
+  `stale_warning`), or open the current `legislation.govt.nz` page; for a
+  historical event or unindexed Act, open the Versions tab on
+  `legislation.govt.nz` and select the version in force at the relevant date;
+  check commencement, savings and transitional provisions where material;
+  record `CURRENT_VERSION_CONFIRMED`, `HISTORICAL_VERSION_CONFIRMED`,
+  `HISTORICAL_VERSION_UNCONFIRMED` or `COMMENCEMENT_REVIEW_REQUIRED`
+  alongside the `status` field below. A provision that has since been
+  renumbered or amended needs the version-at-date, not the version currently
+  displayed by default.
 - **Case:** confirm court, decision date and neutral citation from the
   judgment itself, then run a **bounded** later-treatment search — the
   exact neutral citation, the case name with common variants, and the case

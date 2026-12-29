@@ -26,8 +26,9 @@ Establish what this run can actually retrieve, in order:
    (`list_indexed_acts`, `get_nz_legislation_section`, `get_nz_definition`,
    `search_nz_legislation`) are available, use them first for the 10 indexed
    core NZ Acts (`ITA2007`, `TAA1994`, `GSTA1985`, `CA1993`, `TA2019`,
-   `FRA2013`, `CHA2005`, `ISA2022`, `KSA2006`, `AMLCFT2009`). Check the
-   returned PCO `date_as_at` and any `stale_warning`. **v1 scope limit:** the
+   `FRA2013`, `CHA2005`, `ISA2022`, `KSA2006`, `AMLCFT2009`). Strip client-identifying facts before querying (per
+   `confidentiality-and-injection.md`), and check the returned PCO
+   `date_as_at` and any `stale_warning`. **v1 scope limit:** the
    MCP indexes the **current consolidation only** — for historical
    point-in-time versions, unindexed Acts, regulations/secondary legislation,
    or Bills, proceed to steps 2–4.
@@ -87,8 +88,7 @@ must_check:
   - court and date
   - neutral citation
   - whether the decision has been appealed (this page alone will not show
-    later appellate history — cross-check per the case-authority-check
-    method)
+    later appellate history — cross-check using `nz-tax-authority-check`)
 limitations:
   - public judgment coverage is incomplete, especially below senior courts,
     and where suppression or publication restrictions apply

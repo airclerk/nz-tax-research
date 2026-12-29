@@ -148,10 +148,14 @@ Load in this order. Skip only what the mode genuinely does not need (see
    avoidance, administration, rulings, transitional — considering each
    family the facts touch, not researching every family by default.
 7. **Search legislation first**, unless the task is a named-source LOOKUP.
-   Use `references/nz-tax-public-sources.md` T1 — New Zealand Legislation,
-   official judgments, operative secondary legislation and Gazette notices,
-   applicable public/product rulings within their stated arrangement. Open
-   every source before relying on it; snippets never support a conclusion.
+   When the paired NZ Accounting Legislation MCP (`nz-acc-legislation`) is
+   connected, query it first for the 10 indexed core NZ Acts (current
+   consolidation only; strip client-identifying facts per
+   `references/confidentiality-and-injection.md`), and use
+   `references/nz-tax-public-sources.md` T1 for historical point-in-time
+   versions, unindexed Acts, secondary legislation, Gazette notices, official
+   judgments, and applicable public/product rulings. Open every source before
+   relying on it; snippets never support a conclusion.
 8. **Check IRD technical material and classify its status.** Use T2 of
    `references/nz-tax-public-sources.md` together with the 8-point checklist
    in `references/ird-publication-status.md` — identifier, issue date,
@@ -190,7 +194,7 @@ Load in this order. Skip only what the mode genuinely does not need (see
     apply the current Act's text to a historical transaction without running
     this check.
 13. **Separate legal interpretation from calculation** — see "Calculation
-    handoff" below.
+    boundary" below.
 14. **Draft, verify, and close with a result state.** Draft in the one
     output template the selected mode calls for (see "Output-template
     selection" below). Verify every material
@@ -256,12 +260,13 @@ rather than any invented law:
 
 **Question 1 — "Can you pull up the current text of the ITA 2007 provision
 I've referenced in this workpaper note?"** Named-source content lookup, no
-facts to apply → **LOOKUP**. Method: open the provision on
-legislation.govt.nz (or an official secondary route per the registry's
-access note), confirm the displayed version date, quote the current text
-with the source cited. No research note, no disclaimer beyond a one-line
-review note. (Had the question been whether that provision was still in
-force or had been amended — a status question — it would pre-route to
+facts to apply → **LOOKUP**. Method: retrieve the provision via the paired NZ
+Legislation MCP (`get_nz_legislation_section` for indexed current law) or open
+it on legislation.govt.nz per the registry's access note, confirm the
+displayed PCO `date_as_at`, and quote the current text with the canonical
+`legislation.govt.nz` URL cited. No research note, no disclaimer beyond a
+one-line review note. (Had the question been whether that provision was still
+in force or had been amended — a status question — it would pre-route to
 `nz-tax-authority-check` instead.)
 
 **Question 2 — "The company wrote off a \$180,000 loan to a departing

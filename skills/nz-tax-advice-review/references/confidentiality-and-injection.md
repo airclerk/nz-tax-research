@@ -2,7 +2,7 @@
 
 ## Search-query confidentiality (§5.7)
 
-Public search queries must not contain:
+Public web search queries and MCP legislation tool queries must not contain:
 
 - client names, unless the matter is already a public case and the user
   expressly asks to research it;

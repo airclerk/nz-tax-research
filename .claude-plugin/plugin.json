@@ -9,6 +9,7 @@
     "url": "https://www.airclerk.ai"
   },
   "homepage": "https://www.airclerk.ai/accounting/",
+  "repository": "https://github.com/airclerk/nz-tax-research",
   "privacyPolicyUrl": "https://nz-acc.airclerk.ai/privacy",
   "license": "MIT",
   "keywords": [

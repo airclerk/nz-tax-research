@@ -34,12 +34,13 @@ professional review.
   `FRA2013`, `CHA2005`, `ISA2022`, `KSA2006`, `AMLCFT2009`). v1 covers the
   **current consolidation only**.
 - **Authentication & privacy:** Connecting the hosted MCP uses OAuth 2.1 with
-  email and a one-time verification code (`openid`, `email`). Your email
-  address is processed by Supabase Auth and Airclerk's transactional email
-  provider to authenticate access; application logs record only aggregate
-  tool-call metrics (tool name, allowlisted Act code, latency, result count)
-  and never log raw search query text. See the full
-  [Privacy Policy](https://nz-acc.airclerk.ai/privacy).
+  email and a one-time verification code (`openid`, `email`, no password
+  required). Your email address is processed by Supabase Auth and Airclerk's
+  transactional email provider to authenticate access, and we may send a
+  one-time marketing follow-up with an easy unsubscribe option; application
+  logs record only aggregate tool-call metrics (tool name, allowlisted Act
+  code, latency, result count) and never log raw search query text. See the
+  full [Privacy Policy](https://nz-acc.airclerk.ai/privacy).
 - **Live public-source retrieval:** For historical point-in-time legislation,
   unindexed Acts, secondary legislation, IRD publications, and court decisions
   (or when the MCP is not connected), these skills use Claude's built-in web

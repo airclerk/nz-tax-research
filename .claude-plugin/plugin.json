@@ -1,0 +1,22 @@
+{
+  "name": "nz-tax-research",
+  "displayName": "NZ Tax Research",
+  "version": "1.0.0",
+  "description": "Public-source New Zealand tax research skills for Claude: end-to-end tax research, named authority status checks, and adversarial review of draft tax advice against official NZ legislation, IRD Tax Technical publications, and court decisions. Draft research for qualified professional review, never tax advice.",
+  "author": {
+    "name": "Airclerk",
+    "email": "support@airclerk.ai",
+    "url": "https://www.airclerk.ai"
+  },
+  "homepage": "https://www.airclerk.ai/accounting/",
+  "privacyPolicyUrl": "https://nz-acc.airclerk.ai/privacy",
+  "license": "MIT",
+  "keywords": [
+    "new-zealand",
+    "tax",
+    "accounting",
+    "ird",
+    "legislation",
+    "research"
+  ]
+}

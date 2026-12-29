@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nz-acc-legislation": {
+      "type": "http",
+      "url": "https://nz-acc.airclerk.ai/mcp"
+    }
+  }
+}
